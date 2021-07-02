@@ -38,7 +38,8 @@
 #### s.swap(swap_str) - 두 문자열의 내용을 교환한다.
 
 ### String 탐색
-#### s.find("str", off) -
-#### s.rfind("str", off) -
-#### s.find_first/last_of('c' or "str") - s 내에서 c나 str을 하나라도 찾는다면 해당 index를 반환하고, 없다면 npos를 반환한다. first일 경우에는 index 0부터 탐색하고 last일 경우 마지막 index부터 탐색한다. 
+#### s.find("str", off) - s에 str(또는 char)가 있다면 해당 index를 반환하고, 없다면 -1을 반환. off를 추가로 건네줄 시 off 이후부터 탐색한다.
+#### s.rfind("str", off) - find와 동일한 메커니즘이지만 뒤에서부터 찾는다는 차이점이 있다.
+#### s.find_first/last_of('c' or "str") - s 내에서 c나 str을 하나라도 찾는다면 해당 index를 반환하고, 없다면 npos를 반환한다. first일 경우에는 index 0부터 탐색하고 last일 경우 마지막 index부터 탐색한다.
+*  str "abc"가 들어올 경우 탐색 메커니즘은 s[0]가 a, b, c 중 하나인가 -> s[1]이 a, b, c 중 하나인가 -> ... 임(s에 a가 있는가 -> b가 있는가 -> ... 가 아님).
 #### s.find_first/last_not_of('c' or "str") - s를 처음/마지막 index부터 탐색하면서 주어진 c or str에 포함되지 않은 문자의 index를 반환한다. 만약 모두 포함된다면 -1을 반환한다. 
